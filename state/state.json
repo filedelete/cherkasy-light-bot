@@ -1,5 +1,5 @@
 {
- "fails": 1,
+ "fails": 0,
  "graf_day": "2026-12-24",
  "heartbeat": "2026-12-24",
  "history": {
@@ -1236,7 +1236,7 @@
    ]
   }
  },
- "last_ok": "2026-12-24T04:51:11.564846+02:00",
+ "last_ok": "2026-12-24T05:11:21.746026+02:00",
  "pin": {
   "@uman_news_ukraine": 224089,
   "@umantalknow": 27659
@@ -1394,7 +1394,7 @@
  },
  "site_day": "2026-12-24",
  "stats": {
-  "checks": 129,
+  "checks": 130,
   "fails": 1,
   "published": 1
  },
