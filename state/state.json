@@ -1,5 +1,5 @@
 {
- "fails": 0,
+ "fails": 1,
  "graf_day": "2026-12-24",
  "heartbeat": "2026-12-24",
  "history": {
@@ -1394,7 +1394,8 @@
  },
  "site_day": "2026-12-24",
  "stats": {
-  "checks": 128,
+  "checks": 129,
+  "fails": 1,
   "published": 1
  },
  "status_day": "2026-12-23",
